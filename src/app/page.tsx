@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 const Home = () => {
   return (
   <div>
-    <Button className="my-1 bg-red-500 px-5">Clique aqui!</Button>
+    <Button>Clique aqui!</Button>
   </div>);
 };
 
